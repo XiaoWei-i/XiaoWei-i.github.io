@@ -1,0 +1,416 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="150" viewBox="0 0 290 150">
+<defs><linearGradient id="holder"><stop stop-color="#273b47"/><stop offset=".35" stop-color="#576972"/><stop offset=".64" stop-color="#40535c"/><stop offset="1" stop-color="#253944"/></linearGradient>
+<linearGradient id="post"><stop stop-color="#7d919a"/><stop offset=".3" stop-color="#dbe2e4"/><stop offset=".6" stop-color="#a5b5b9"/><stop offset="1" stop-color="#73868d"/></linearGradient>
+<linearGradient id="lens" x2=".85" y2="1"><stop stop-color="#abc8d0"/><stop offset=".45" stop-color="#729da9"/><stop offset="1" stop-color="#486c7c"/></linearGradient></defs>
+<polygon points="10,108.25 52.14,146.44 52.14,143.18 10,105" fill="#c2d0d4" stroke="#97aab4" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="52.14,146.44 283.94,87.63 283.94,84.38 52.14,143.18" fill="#b8c5ca" stroke="#97aab4" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="10,105 241.8,46.2 283.94,84.38 52.14,143.18" fill="#e5edef" stroke="#97aab4" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 18.15 105.77)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 18.51 105.77)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 24.03 111.1)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 24.39 111.1)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 29.91 116.43)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 30.27 116.42)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 35.79 121.76)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 36.15 121.75)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 41.67 127.09)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 42.03 127.08)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 47.55 132.41)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 47.91 132.41)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 53.43 137.74)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 53.79 137.74)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 29.55 102.88)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 29.91 102.88)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 35.43 108.21)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 35.79 108.2)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 41.31 113.54)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 41.67 113.53)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 47.19 118.87)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 47.55 118.86)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 53.07 124.19)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 53.43 124.19)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 58.95 129.52)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 59.31 129.52)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 64.83 134.85)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 65.19 134.84)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 40.95 99.99)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 41.31 99.98)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 46.83 105.32)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 47.19 105.31)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 52.71 110.65)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 53.07 110.64)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 58.59 115.97)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 58.95 115.97)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 64.47 121.3)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 64.83 121.3)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 70.35 126.63)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 70.71 126.62)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 76.23 131.96)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 76.59 131.95)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 52.35 97.1)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 52.71 97.09)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 58.23 102.43)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 58.59 102.42)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 64.11 107.75)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 64.47 107.75)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 69.99 113.08)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 70.35 113.08)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 75.87 118.41)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 76.23 118.4)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 81.75 123.74)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 82.11 123.73)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 87.63 129.07)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 87.99 129.06)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 63.75 94.21)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 64.11 94.2)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 69.63 99.53)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 69.99 99.53)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 75.51 104.86)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 75.87 104.86)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 81.39 110.19)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 81.75 110.18)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 87.27 115.52)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 87.63 115.51)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 93.15 120.85)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 93.51 120.84)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 99.03 126.17)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 99.39 126.17)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 75.15 91.31)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 75.51 91.31)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 81.03 96.64)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 81.39 96.64)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 86.91 101.97)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 87.27 101.96)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 92.79 107.3)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 93.15 107.29)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 98.67 112.63)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 99.03 112.62)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 104.55 117.95)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 104.91 117.95)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 110.43 123.28)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 110.79 123.28)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 86.55 88.42)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 86.91 88.42)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 92.43 93.75)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 92.79 93.74)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 98.31 99.08)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 98.67 99.07)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 104.19 104.41)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 104.55 104.4)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 110.07 109.73)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 110.43 109.73)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 115.95 115.06)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 116.31 115.06)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 121.83 120.39)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 122.19 120.38)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 97.95 85.53)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 98.31 85.52)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 103.83 90.86)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 104.19 90.85)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 109.71 96.19)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 110.07 96.18)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 115.59 101.51)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 115.95 101.51)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 121.47 106.84)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 121.83 106.84)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 127.35 112.17)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 127.71 112.16)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 133.23 117.5)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 133.59 117.49)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 109.35 82.64)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 109.71 82.63)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 115.23 87.97)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 115.59 87.96)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 121.11 93.29)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 121.47 93.29)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 126.99 98.62)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 127.35 98.62)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 132.87 103.95)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 133.23 103.94)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 138.75 109.28)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 139.11 109.27)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 144.63 114.61)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 144.99 114.6)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 120.75 79.75)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 121.11 79.74)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 126.63 85.07)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 126.99 85.07)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 132.51 90.4)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 132.87 90.4)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 138.39 95.73)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 138.75 95.72)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 144.27 101.06)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 144.63 101.05)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 150.15 106.39)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 150.51 106.38)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 156.03 111.71)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 156.39 111.71)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 132.15 76.85)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 132.51 76.85)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 138.03 82.18)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 138.39 82.18)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 143.91 87.51)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 144.27 87.5)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 149.79 92.84)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 150.15 92.83)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 155.67 98.17)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 156.03 98.16)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 161.55 103.49)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 161.91 103.49)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 167.43 108.82)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 167.79 108.82)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 143.55 73.96)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 143.91 73.96)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 149.43 79.29)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 149.79 79.28)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 155.31 84.62)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 155.67 84.61)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 161.19 89.95)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 161.55 89.94)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 167.07 95.27)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 167.43 95.27)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 172.95 100.6)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 173.31 100.6)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 178.83 105.93)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 179.19 105.92)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 154.95 71.07)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 155.31 71.06)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 160.83 76.4)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 161.19 76.39)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 166.71 81.73)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 167.07 81.72)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 172.59 87.05)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 172.95 87.05)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 178.47 92.38)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 178.83 92.38)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 184.35 97.71)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 184.71 97.7)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 190.23 103.04)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 190.59 103.03)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 166.35 68.18)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 166.71 68.17)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 172.23 73.51)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 172.59 73.5)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 178.11 78.83)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 178.47 78.83)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 183.99 84.16)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 184.35 84.16)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 189.87 89.49)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 190.23 89.48)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 195.75 94.82)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 196.11 94.81)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 201.63 100.15)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 201.99 100.14)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 177.75 65.29)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 178.11 65.28)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 183.63 70.61)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 183.99 70.61)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 189.51 75.94)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 189.87 75.94)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 195.39 81.27)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 195.75 81.26)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 201.27 86.6)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 201.63 86.59)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 207.15 91.93)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 207.51 91.92)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 213.03 97.25)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 213.39 97.25)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 189.15 62.39)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 189.51 62.39)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 195.03 67.72)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 195.39 67.72)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 200.91 73.05)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 201.27 73.04)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 206.79 78.38)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 207.15 78.37)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 212.67 83.71)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 213.03 83.7)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 218.55 89.03)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 218.91 89.03)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 224.43 94.36)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 224.79 94.36)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 200.55 59.5)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 200.91 59.5)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 206.43 64.83)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 206.79 64.82)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 212.31 70.16)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 212.67 70.15)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 218.19 75.49)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 218.55 75.48)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 224.07 80.81)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 224.43 80.81)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 229.95 86.14)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 230.31 86.14)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 235.83 91.47)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 236.19 91.46)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 211.95 56.61)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 212.31 56.6)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 217.83 61.94)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 218.19 61.93)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 223.71 67.27)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 224.07 67.26)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 229.59 72.59)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 229.95 72.59)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 235.47 77.92)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 235.83 77.92)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 241.35 83.25)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 241.71 83.24)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 247.23 88.58)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 247.59 88.57)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 223.35 53.72)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 223.71 53.71)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 229.23 59.05)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 229.59 59.04)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 235.11 64.37)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 235.47 64.37)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 240.99 69.7)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 241.35 69.7)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 246.87 75.03)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 247.23 75.02)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 252.75 80.36)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 253.11 80.35)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 258.63 85.69)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 258.99 85.68)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 234.75 50.83)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 235.11 50.82)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 240.63 56.15)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 240.99 56.15)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 246.51 61.48)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 246.87 61.48)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 252.39 66.81)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 252.75 66.8)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 258.27 72.14)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 258.63 72.13)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 264.15 77.47)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 264.51 77.46)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 270.03 82.79)" r="1.2" fill="#8197a0" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 270.39 82.79)" r="0.696" fill="#526976" stroke="none" stroke-width="0"/>
+<path d="M206.73 30.55 C229.53 28.49 240.57 50.18 214.86 57.22" fill="none" stroke="#849395" stroke-width="0.85" stroke-linecap="round"/>
+<path d="M214.86 57.22 C134.91 71.81 188.02 108.92 97.62 123.38" fill="none" stroke="#8d9d9e" stroke-width="0.7" stroke-linecap="round"/>
+<polygon points="190.49,76.83 196.86,82.6 196.86,79.81 190.49,74.04" fill="#313e48" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="196.86,82.6 222.51,76.09 222.51,73.3 196.86,79.81" fill="#263640" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="190.49,74.04 216.14,67.53 222.51,73.3 196.86,79.81" fill="#586c75" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="199.99,72.56 201.56,73.98 201.56,72.12 199.99,70.7" fill="#313e48" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="201.56,73.98 225.31,67.96 225.31,66.1 201.56,72.12" fill="#263640" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="199.99,70.7 223.74,64.67 225.31,66.1 201.56,72.12" fill="#586c75" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="204.69,76.82 206.26,78.24 206.26,76.38 204.69,74.96" fill="#313e48" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="206.26,78.24 230.01,72.22 230.01,70.36 206.26,76.38" fill="#263640" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="204.69,74.96 228.44,68.94 230.01,70.36 206.26,76.38" fill="#586c75" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="214.07,69.05 214.15,68.79 214.32,68.54 214.58,68.3 214.92,68.09 215.34,67.91 215.81,67.76 216.33,67.66 216.87,67.59 217.43,67.58 217.98,67.61 218.52,67.68 219.01,67.8 219.45,67.96 219.83,68.15 220.13,68.37 220.34,68.61 220.46,68.87 220.48,69.13 220.48,70.81 220.41,71.07 220.24,71.32 219.98,71.56 219.63,71.77 219.22,71.95 218.75,72.1 218.23,72.21 217.68,72.27 217.13,72.28 216.57,72.25 216.04,72.18 215.54,72.06 215.1,71.9 214.73,71.71 214.43,71.49 214.22,71.25 214.1,70.99 214.07,70.73" fill="#818e95" stroke="#283b43" stroke-width=".68" stroke-linejoin="round"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 217.28 69.09)" r="3" fill="#b9c5c8" stroke="#283b43" stroke-width="0.63"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 217.28 69.09)" r="1.25" fill="#354852" stroke="none" stroke-width="0"/>
+<polygon points="194.2,61.67 194.36,61.11 194.72,60.57 195.27,60.07 196,59.61 196.89,59.23 197.89,58.91 199,58.69 200.16,58.56 201.35,58.52 202.54,58.59 203.67,58.75 204.73,59 205.67,59.33 206.47,59.74 207.11,60.21 207.56,60.73 207.82,61.28 207.86,61.84 207.86,75.79 207.7,76.35 207.34,76.89 206.79,77.4 206.06,77.85 205.17,78.24 204.17,78.55 203.06,78.77 201.9,78.9 200.71,78.94 199.52,78.87 198.39,78.71 197.33,78.46 196.39,78.13 195.59,77.72 194.95,77.25 194.5,76.73 194.24,76.18 194.2,75.62" fill="url(#holder)" stroke="#263744" stroke-width=".68" stroke-linejoin="round"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 201.03 61.76)" r="6.4" fill="#74858a" stroke="#263744" stroke-width="0.63"/>
+<polygon points="197.08,46.83 197.17,46.5 197.38,46.19 197.7,45.9 198.12,45.64 198.63,45.41 199.22,45.23 199.85,45.1 200.53,45.03 201.22,45.01 201.9,45.04 202.56,45.14 203.17,45.28 203.71,45.48 204.18,45.71 204.54,45.98 204.81,46.28 204.95,46.6 204.98,46.93 204.98,61.81 204.89,62.13 204.68,62.44 204.36,62.73 203.94,62.99 203.43,63.22 202.84,63.4 202.21,63.53 201.53,63.6 200.84,63.62 200.16,63.59 199.5,63.5 198.89,63.35 198.35,63.16 197.88,62.92 197.51,62.65 197.25,62.35 197.11,62.03 197.08,61.71" fill="url(#post)" stroke="#546975" stroke-width=".68" stroke-linejoin="round"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 201.03 46.88)" r="3.7" fill="#d9e1e0" stroke="#546975" stroke-width="0.63"/>
+<polyline points="200.3,62.61 200.3,49.13" fill="none" stroke="#eff3f0" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polygon points="191.45,68.57 191.47,68.09 191.54,67.67 191.65,67.32 191.81,67.04 191.99,66.86 192.21,66.76 196.96,65.56 197.2,65.56 197.46,65.67 197.72,65.86 197.98,66.14 198.24,66.51 198.48,66.94 198.7,67.42 198.88,67.95 199.04,68.49 199.15,69.05 199.22,69.6 199.24,70.12 199.22,70.6 199.15,71.02 199.04,71.38 198.88,71.65 198.7,71.84 198.48,71.93 193.73,73.13 193.49,73.13 193.23,73.03 192.97,72.83 192.71,72.55 192.45,72.19 192.21,71.76 191.99,71.27 191.81,70.75 191.65,70.2 191.54,69.64 191.47,69.09" fill="#45535d" stroke="#243440" stroke-width=".68" stroke-linejoin="round"/>
+<circle transform="matrix(0.49 0.444 0 -0.93 192.97 69.95)" r="3.1" fill="#65757b" stroke="#243440" stroke-width="0.63"/>
+<polygon points="201.81,16.25 201.83,15.94 201.87,15.66 201.95,15.43 202.04,15.26 202.17,15.14 202.3,15.08 208,13.63 208.16,13.64 208.32,13.7 208.49,13.83 208.67,14.01 208.83,14.24 208.98,14.52 209.12,14.83 209.25,15.17 209.34,15.53 209.42,15.89 209.46,16.24 209.47,16.58 209.46,16.88 209.42,17.16 209.34,17.39 209.25,17.56 209.12,17.68 208.98,17.74 203.28,19.19 203.13,19.19 202.97,19.12 202.79,18.99 202.62,18.81 202.46,18.58 202.3,18.3 202.17,17.99 202.04,17.65 201.95,17.29 201.87,16.94 201.83,16.58" fill="#8d8577" stroke="#384851" stroke-width=".68" stroke-linejoin="round"/>
+<circle transform="matrix(0.49 0.444 0 -0.93 202.79 17.13)" r="2" fill="#9ca8a9" stroke="#384851" stroke-width="0.63"/>
+<polygon points="205.08,14.79 205.1,14.31 205.17,13.89 205.28,13.54 205.43,13.26 205.62,13.08 205.84,12.98 209.64,12.02 209.88,12.03 210.13,12.13 210.39,12.32 210.66,12.61 210.91,12.97 211.15,13.4 211.37,13.88 211.56,14.41 211.71,14.96 211.82,15.51 211.89,16.06 211.91,16.58 211.89,17.06 211.82,17.48 211.71,17.84 211.56,18.11 211.37,18.3 211.15,18.39 207.35,19.35 207.11,19.35 206.86,19.25 206.59,19.05 206.33,18.77 206.08,18.41 205.84,17.98 205.62,17.49 205.43,16.97 205.28,16.42 205.17,15.86 205.1,15.31" fill="#43565e" stroke="#30434d" stroke-width=".68" stroke-linejoin="round"/>
+<circle transform="matrix(0.49 0.444 0 -0.93 206.59 16.17)" r="3.1" fill="#66777e" stroke="#30434d" stroke-width="0.63"/>
+<polygon points="200.34,39.09 213.57,51.08 215.04,49.62 215.04,27.3 213.08,20.88 201.81,10.67 199.85,12.61 199.85,34.93" fill="#556571" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="207.4,52.65 208.87,51.19 215.04,49.62 213.57,51.08" fill="#455660" stroke="#253845" stroke-width="0.53" stroke-linejoin="round" opacity="1"/>
+<polygon points="208.87,51.19 208.87,28.87 215.04,27.3 215.04,49.62" fill="#7c8d92" stroke="#253845" stroke-width="0.53" stroke-linejoin="round" opacity="1"/>
+<polygon points="208.87,28.87 206.91,22.44 213.08,20.88 215.04,27.3" fill="#89989b" stroke="#253845" stroke-width="0.53" stroke-linejoin="round" opacity="1"/>
+<polygon points="206.91,22.44 195.64,12.23 201.81,10.67 213.08,20.88" fill="#797e80" stroke="#253845" stroke-width="0.53" stroke-linejoin="round" opacity="1"/>
+<polygon points="195.64,12.23 193.68,14.18 199.85,12.61 201.81,10.67" fill="#66757e" stroke="#253845" stroke-width="0.53" stroke-linejoin="round" opacity="1"/>
+<polygon points="194.17,40.66 207.4,52.65 208.87,51.19 208.87,28.87 206.91,22.44 195.64,12.23 193.68,14.18 193.68,36.5" fill="#34434d" stroke="#253845" stroke-width="0.7" stroke-linejoin="round" opacity="1"/>
+<circle transform="matrix(0.49 0.444 0 -0.93 200.95 32.02)" r="10.8" fill="#192e38" stroke="#687d85" stroke-width="0.64"/>
+<circle transform="matrix(0.49 0.444 0 -0.93 200.95 32.02)" r="8.3" fill="#476476" stroke="#253844" stroke-width="0.64"/>
+<circle transform="matrix(0.49 0.444 0 -0.93 200.95 32.02)" r="6.8" fill="url(#lens)" stroke="#8ca5ad" stroke-width="0.64"/>
+<circle transform="matrix(0.49 0.444 0 -0.93 200.11 30.23)" r="3.2" fill="#b0cecf" stroke="none" stroke-width="0"/>
+<polyline points="98.43,58.02 200.55,32.12" fill="none" stroke="#5fbab3" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.32"/>
+<polyline points="98.43,58.02 200.55,32.12" fill="none" stroke="#2d9b99" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polygon points="82.19,104.3 88.56,110.08 88.56,107.29 82.19,101.51" fill="#313e48" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="88.56,110.08 114.21,103.57 114.21,100.78 88.56,107.29" fill="#263640" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="82.19,101.51 107.84,95.01 114.21,100.78 88.56,107.29" fill="#586c75" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="91.69,100.03 93.26,101.45 93.26,99.59 91.69,98.17" fill="#313e48" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="93.26,101.45 117.01,95.43 117.01,93.57 93.26,99.59" fill="#263640" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="91.69,98.17 115.44,92.15 117.01,93.57 93.26,99.59" fill="#586c75" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="96.39,104.3 97.96,105.72 97.96,103.86 96.39,102.44" fill="#313e48" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="97.96,105.72 121.71,99.69 121.71,97.83 97.96,103.86" fill="#263640" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="96.39,102.44 120.14,96.41 121.71,97.83 97.96,103.86" fill="#586c75" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="105.77,96.53 105.85,96.27 106.02,96.01 106.28,95.78 106.62,95.56 107.04,95.38 107.51,95.24 108.03,95.13 108.57,95.07 109.13,95.05 109.68,95.08 110.22,95.16 110.71,95.28 111.15,95.43 111.53,95.62 111.83,95.84 112.04,96.09 112.16,96.34 112.18,96.61 112.18,98.28 112.11,98.54 111.94,98.8 111.68,99.03 111.33,99.25 110.92,99.43 110.45,99.57 109.93,99.68 109.38,99.74 108.83,99.76 108.27,99.73 107.74,99.65 107.24,99.53 106.8,99.38 106.43,99.19 106.13,98.96 105.92,98.72 105.8,98.47 105.77,98.2" fill="#818e95" stroke="#283b43" stroke-width=".68" stroke-linejoin="round"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 108.98 96.57)" r="3" fill="#b9c5c8" stroke="#283b43" stroke-width="0.63"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 108.98 96.57)" r="1.25" fill="#354852" stroke="none" stroke-width="0"/>
+<polygon points="85.9,89.14 86.06,88.59 86.42,88.04 86.97,87.54 87.7,87.09 88.59,86.7 89.59,86.39 90.7,86.16 91.86,86.03 93.05,86 94.24,86.06 95.37,86.22 96.43,86.47 97.37,86.81 98.17,87.22 98.81,87.69 99.26,88.2 99.52,88.75 99.56,89.32 99.56,103.27 99.4,103.82 99.04,104.37 98.49,104.87 97.76,105.32 96.87,105.71 95.87,106.02 94.76,106.25 93.6,106.38 92.41,106.41 91.22,106.35 90.09,106.19 89.03,105.94 88.09,105.6 87.29,105.19 86.65,104.72 86.2,104.21 85.94,103.66 85.9,103.09" fill="url(#holder)" stroke="#263744" stroke-width=".68" stroke-linejoin="round"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 92.73 89.23)" r="6.4" fill="#74858a" stroke="#263744" stroke-width="0.63"/>
+<polygon points="88.78,74.3 88.87,73.98 89.08,73.66 89.4,73.37 89.82,73.11 90.33,72.89 90.92,72.71 91.55,72.58 92.23,72.5 92.92,72.48 93.6,72.52 94.26,72.61 94.87,72.76 95.41,72.95 95.88,73.19 96.24,73.46 96.51,73.76 96.65,74.07 96.68,74.4 96.68,89.28 96.59,89.6 96.38,89.92 96.06,90.21 95.64,90.47 95.13,90.69 94.54,90.87 93.91,91 93.23,91.08 92.54,91.1 91.86,91.06 91.2,90.97 90.59,90.82 90.05,90.63 89.58,90.39 89.21,90.12 88.95,89.82 88.81,89.51 88.78,89.18" fill="url(#post)" stroke="#546975" stroke-width=".68" stroke-linejoin="round"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 92.73 74.35)" r="3.7" fill="#d9e1e0" stroke="#546975" stroke-width="0.63"/>
+<polyline points="92,90.09 92,76.6" fill="none" stroke="#eff3f0" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polygon points="83.15,96.05 83.17,95.57 83.24,95.14 83.35,94.79 83.51,94.52 83.69,94.33 83.91,94.24 88.66,93.03 88.9,93.04 89.16,93.14 89.42,93.33 89.68,93.62 89.94,93.98 90.18,94.41 90.4,94.89 90.58,95.42 90.74,95.97 90.85,96.53 90.92,97.07 90.94,97.59 90.92,98.07 90.85,98.5 90.74,98.85 90.58,99.13 90.4,99.31 90.18,99.4 85.43,100.61 85.19,100.6 84.93,100.5 84.67,100.31 84.41,100.02 84.15,99.66 83.91,99.23 83.69,98.75 83.51,98.22 83.35,97.67 83.24,97.12 83.17,96.57" fill="#45535d" stroke="#243440" stroke-width=".68" stroke-linejoin="round"/>
+<circle transform="matrix(0.49 0.444 0 -0.93 84.67 97.42)" r="3.1" fill="#65757b" stroke="#243440" stroke-width="0.63"/>
+<polygon points="92.04,66.57 105.27,78.56 106.74,77.1 106.74,54.78 104.78,48.35 93.51,38.14 91.55,40.08 91.55,62.4" fill="#556571" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="99.1,80.12 100.57,78.66 106.74,77.1 105.27,78.56" fill="#455660" stroke="#253845" stroke-width="0.53" stroke-linejoin="round" opacity="1"/>
+<polygon points="100.57,78.66 100.57,56.34 106.74,54.78 106.74,77.1" fill="#7c8d92" stroke="#253845" stroke-width="0.53" stroke-linejoin="round" opacity="1"/>
+<polygon points="100.57,56.34 98.61,49.92 104.78,48.35 106.74,54.78" fill="#89989b" stroke="#253845" stroke-width="0.53" stroke-linejoin="round" opacity="1"/>
+<polygon points="98.61,49.92 87.34,39.71 93.51,38.14 104.78,48.35" fill="#797e80" stroke="#253845" stroke-width="0.53" stroke-linejoin="round" opacity="1"/>
+<polygon points="87.34,39.71 85.38,41.65 91.55,40.08 93.51,38.14" fill="#66757e" stroke="#253845" stroke-width="0.53" stroke-linejoin="round" opacity="1"/>
+<polygon points="85.87,68.13 99.1,80.12 100.57,78.66 100.57,56.34 98.61,49.92 87.34,39.71 85.38,41.65 85.38,63.97" fill="#34434d" stroke="#253845" stroke-width="0.7" stroke-linejoin="round" opacity="1"/>
+<circle transform="matrix(0.49 0.444 0 -0.93 92.65 59.49)" r="10.8" fill="#192e38" stroke="#687d85" stroke-width="0.64"/>
+<circle transform="matrix(0.49 0.444 0 -0.93 92.65 59.49)" r="8.3" fill="#476476" stroke="#253844" stroke-width="0.64"/>
+<circle transform="matrix(0.49 0.444 0 -0.93 92.65 59.49)" r="6.8" fill="url(#lens)" stroke="#8ca5ad" stroke-width="0.64"/>
+<circle transform="matrix(0.49 0.444 0 -0.93 91.81 57.7)" r="3.2" fill="#b0cecf" stroke="none" stroke-width="0"/>
+<polygon points="86.2,55.44 86.21,55.13 86.26,54.86 86.33,54.63 86.43,54.46 86.55,54.34 86.69,54.28 97.14,51.63 97.29,51.63 97.46,51.69 97.63,51.82 97.8,52 97.97,52.24 98.12,52.51 98.26,52.83 98.38,53.16 98.48,53.52 98.55,53.88 98.6,54.23 98.61,54.57 98.6,54.88 98.55,55.15 98.48,55.38 98.38,55.56 98.26,55.68 98.12,55.73 87.67,58.39 87.52,58.38 87.35,58.32 87.18,58.19 87.01,58.01 86.84,57.78 86.69,57.5 86.55,57.19 86.43,56.85 86.33,56.49 86.26,56.13 86.21,55.78" fill="#a38b6a" stroke="#39464a" stroke-width=".68" stroke-linejoin="round"/>
+<circle transform="matrix(0.49 0.444 0 -0.93 87.18 56.33)" r="2" fill="#887560" stroke="#39464a" stroke-width="0.63"/>
+<polygon points="81.57,55.65 81.59,55.08 81.68,54.57 81.81,54.15 81.99,53.82 82.21,53.6 82.47,53.49 86.27,52.53 86.56,52.54 86.87,52.66 87.18,52.89 87.49,53.23 87.8,53.66 88.09,54.17 88.35,54.75 88.57,55.38 88.75,56.03 88.88,56.7 88.97,57.35 88.99,57.97 88.97,58.55 88.88,59.05 88.75,59.47 88.57,59.8 88.35,60.02 88.09,60.13 84.29,61.1 84,61.09 83.69,60.97 83.38,60.74 83.07,60.4 82.76,59.97 82.47,59.45 82.21,58.87 81.99,58.25 81.81,57.59 81.68,56.93 81.59,56.27" fill="#59696f" stroke="#29353a" stroke-width=".68" stroke-linejoin="round"/>
+<circle transform="matrix(0.49 0.444 0 -0.93 83.38 57.29)" r="3.7" fill="#25353e" stroke="#29353a" stroke-width="0.63"/>
+<polyline points="84.92,60.27 87.81,59.54" fill="none" stroke="#849095" stroke-width="0.38" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polyline points="84.92,59.25 87.81,58.51" fill="none" stroke="#849095" stroke-width="0.38" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polyline points="84.92,58.09 87.81,57.35" fill="none" stroke="#849095" stroke-width="0.38" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polyline points="84.92,56.92 87.81,56.19" fill="none" stroke="#849095" stroke-width="0.38" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<circle transform="matrix(0.49 0.444 0 -0.93 83.28 57.32)" r="1.18" fill="#73838b" stroke="none" stroke-width="0"/>
+<polygon points="76.89,66.54 76.9,66.23 76.95,65.95 77.02,65.73 77.12,65.55 77.24,65.43 77.38,65.37 87.83,62.72 87.98,62.72 88.15,62.79 88.32,62.91 88.49,63.1 88.66,63.33 88.81,63.61 88.95,63.92 89.07,64.26 89.17,64.61 89.24,64.97 89.29,65.33 89.3,65.66 89.29,65.97 89.24,66.24 89.17,66.47 89.07,66.65 88.95,66.77 88.81,66.83 78.36,69.48 78.21,69.48 78.04,69.41 77.87,69.28 77.7,69.1 77.53,68.87 77.38,68.59 77.24,68.28 77.12,67.94 77.02,67.59 76.95,67.23 76.9,66.87" fill="#a38b6a" stroke="#39464a" stroke-width=".68" stroke-linejoin="round"/>
+<circle transform="matrix(0.49 0.444 0 -0.93 77.87 67.43)" r="2" fill="#887560" stroke="#39464a" stroke-width="0.63"/>
+<polygon points="72.26,66.75 72.28,66.17 72.37,65.67 72.5,65.25 72.68,64.92 72.9,64.7 73.16,64.59 76.96,63.62 77.25,63.63 77.56,63.75 77.87,63.98 78.18,64.32 78.49,64.75 78.78,65.27 79.04,65.85 79.26,66.47 79.44,67.13 79.57,67.79 79.66,68.45 79.68,69.07 79.66,69.64 79.57,70.15 79.44,70.57 79.26,70.9 79.04,71.12 78.78,71.23 74.98,72.19 74.69,72.18 74.38,72.06 74.07,71.83 73.76,71.49 73.45,71.06 73.16,70.55 72.9,69.97 72.68,69.34 72.5,68.69 72.37,68.02 72.28,67.37" fill="#59696f" stroke="#29353a" stroke-width=".68" stroke-linejoin="round"/>
+<circle transform="matrix(0.49 0.444 0 -0.93 74.07 68.39)" r="3.7" fill="#25353e" stroke="#29353a" stroke-width="0.63"/>
+<polyline points="75.61,71.37 78.5,70.63" fill="none" stroke="#849095" stroke-width="0.38" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polyline points="75.61,70.34 78.5,69.61" fill="none" stroke="#849095" stroke-width="0.38" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polyline points="75.61,69.18 78.5,68.44" fill="none" stroke="#849095" stroke-width="0.38" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polyline points="75.61,68.02 78.5,67.28" fill="none" stroke="#849095" stroke-width="0.38" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<circle transform="matrix(0.49 0.444 0 -0.93 73.97 68.41)" r="1.18" fill="#73838b" stroke="none" stroke-width="0"/>
+<path d="M91.78 59.71 C64.14 65.17 38.07 96.79 27.62 101.3" fill="none" stroke="#b69d6d" stroke-width="0.82" stroke-linecap="round"/>
+<path d="M27.62 101.3 C17.66 104.4 7.64 105.24 1.91 107.41" fill="none" stroke="#b69d6d" stroke-width="0.82" stroke-linecap="round"/>
+<polygon points="56.99,127.75 66.79,136.63 66.79,131.05 56.99,122.17" fill="#8d7971" stroke="#61707a" stroke-width="0.68" stroke-linejoin="round" opacity="1"/>
+<polygon points="66.79,136.63 100.04,128.19 100.04,122.61 66.79,131.05" fill="#7f7874" stroke="#61707a" stroke-width="0.68" stroke-linejoin="round" opacity="1"/>
+<polygon points="56.99,122.17 90.24,113.73 100.04,122.61 66.79,131.05" fill="#d7dedd" stroke="#61707a" stroke-width="0.68" stroke-linejoin="round" opacity="1"/>
+<polygon points="57.94,119.14 88.34,111.42 91.22,112.29 99.06,123.12 98.14,124.95 68.69,132.42 65.81,131.55 58.46,121.41" fill="#b88976" stroke="#766f69" stroke-width="0.69" stroke-linejoin="round" opacity="1"/>
+<polygon points="59.87,120.25 89.32,112.78 97.16,123.6 67.71,131.07" fill="#eff0e8" stroke="#9aa9a3" stroke-width="0.5" stroke-linejoin="round" opacity="1"/>
+<polygon points="61.31,120.68 80.31,115.86 87.17,125.33 68.17,130.15" fill="#273f4e" stroke="#52636a" stroke-width="0.6" stroke-linejoin="round" opacity="1"/>
+<polygon points="62.75,121.12 79.85,116.78 85.73,124.9 68.63,129.24" fill="#4b8694" stroke="none" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 87.02 117.36)" r="1.15" fill="#839194" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 89.96 121.42)" r="1.15" fill="#839194" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 85.73 120.09)" r="1.15" fill="#839194" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 91.25 118.69)" r="1.15" fill="#839194" stroke="none" stroke-width="0"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 88.49 119.39)" r="2.4" fill="#a2adae" stroke="#7d8b8c" stroke-width="0.4"/>
+<polygon points="78.44,50.84 79.72,51.99 79.72,44.55 78.44,43.4" fill="#394b58" stroke="#253845" stroke-width="0.54" stroke-linejoin="round" opacity="1"/>
+<polygon points="79.72,51.99 86.37,50.31 86.37,42.87 79.72,44.55" fill="#283a46" stroke="#253845" stroke-width="0.54" stroke-linejoin="round" opacity="1"/>
+<polygon points="78.44,43.4 85.09,41.71 86.37,42.87 79.72,44.55" fill="#72828d" stroke="#253845" stroke-width="0.54" stroke-linejoin="round" opacity="1"/>
+<polygon points="78.8,53.81 79.88,54.79 79.88,50.88 78.8,49.9" fill="#293a45" stroke="#253845" stroke-width="0.47" stroke-linejoin="round" opacity="1"/>
+<polygon points="79.88,54.79 85.58,53.34 85.58,49.43 79.88,50.88" fill="#42525a" stroke="#253845" stroke-width="0.47" stroke-linejoin="round" opacity="1"/>
+<polygon points="78.8,49.9 84.5,48.46 85.58,49.43 79.88,50.88" fill="#71848a" stroke="#253845" stroke-width="0.47" stroke-linejoin="round" opacity="1"/>
+<polygon points="83.54,55.46 84.81,56.61 84.81,49.17 83.54,48.02" fill="#394b58" stroke="#253845" stroke-width="0.54" stroke-linejoin="round" opacity="1"/>
+<polygon points="84.81,56.61 91.46,54.92 91.46,47.48 84.81,49.17" fill="#283a46" stroke="#253845" stroke-width="0.54" stroke-linejoin="round" opacity="1"/>
+<polygon points="83.54,48.02 90.19,46.33 91.46,47.48 84.81,49.17" fill="#72828d" stroke="#253845" stroke-width="0.54" stroke-linejoin="round" opacity="1"/>
+<polygon points="83.9,58.43 84.97,59.4 84.97,55.5 83.9,54.52" fill="#293a45" stroke="#253845" stroke-width="0.47" stroke-linejoin="round" opacity="1"/>
+<polygon points="84.97,59.4 90.67,57.96 90.67,54.05 84.97,55.5" fill="#42525a" stroke="#253845" stroke-width="0.47" stroke-linejoin="round" opacity="1"/>
+<polygon points="83.9,54.52 89.6,53.08 90.67,54.05 84.97,55.5" fill="#71848a" stroke="#253845" stroke-width="0.47" stroke-linejoin="round" opacity="1"/>
+<polygon points="77.9,43.19 79.52,44.66 79.52,33.49 77.9,32.03" fill="#455762" stroke="#253845" stroke-width="0.6" stroke-linejoin="round" opacity="1"/>
+<polygon points="79.52,44.66 86.17,42.97 86.17,31.81 79.52,33.49" fill="#647580" stroke="#253845" stroke-width="0.6" stroke-linejoin="round" opacity="1"/>
+<polygon points="77.9,32.03 84.55,30.34 86.17,31.81 79.52,33.49" fill="#95a5ac" stroke="#253845" stroke-width="0.6" stroke-linejoin="round" opacity="1"/>
+<circle transform="matrix(0.49 0.444 0 -0.93 78.59 42.01)" r="1.05" fill="#becacc" stroke="none" stroke-width="0"/>
+<polygon points="83.78,48.52 85.4,49.98 85.4,38.82 83.78,37.36" fill="#455762" stroke="#253845" stroke-width="0.6" stroke-linejoin="round" opacity="1"/>
+<polygon points="85.4,49.98 92.05,48.3 92.05,37.14 85.4,38.82" fill="#647580" stroke="#253845" stroke-width="0.6" stroke-linejoin="round" opacity="1"/>
+<polygon points="83.78,37.36 90.43,35.67 92.05,37.14 85.4,38.82" fill="#95a5ac" stroke="#253845" stroke-width="0.6" stroke-linejoin="round" opacity="1"/>
+<circle transform="matrix(0.49 0.444 0 -0.93 84.47 47.34)" r="1.05" fill="#becacc" stroke="none" stroke-width="0"/>
+<polygon points="73.91,32.28 84.2,41.61 84.2,30.45 73.91,21.12" fill="#394b58" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="84.2,41.61 96.55,38.47 96.55,27.31 84.2,30.45" fill="#283a46" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polygon points="73.91,21.12 86.26,17.99 96.55,27.31 84.2,30.45" fill="#72828d" stroke="#253845" stroke-width="0.65" stroke-linejoin="round" opacity="1"/>
+<polyline points="74.7,26.6 83.32,34.41" fill="none" stroke="#96a6ac" stroke-width="0.56" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polygon points="77.91,20.92 78.09,20.31 78.48,19.73 79.07,19.19 79.86,18.7 80.81,18.28 81.9,17.94 83.09,17.7 84.34,17.56 85.63,17.52 86.9,17.59 88.13,17.76 89.27,18.04 90.28,18.4 91.15,18.84 91.83,19.35 92.32,19.9 92.6,20.49 92.65,21.1 92.65,24.35 92.47,24.96 92.08,25.54 91.49,26.08 90.7,26.57 89.75,26.99 88.66,27.33 87.47,27.57 86.22,27.71 84.93,27.75 83.66,27.68 82.43,27.51 81.29,27.23 80.28,26.87 79.41,26.43 78.72,25.93 78.24,25.37 77.96,24.78 77.91,24.17" fill="url(#post)" stroke="#3e515b" stroke-width=".68" stroke-linejoin="round"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 85.28 21.01)" r="6.9" fill="#9baab0" stroke="#3e515b" stroke-width="0.63"/>
+<polygon points="79.51,19.08 79.65,18.6 79.96,18.15 80.42,17.72 81.04,17.34 81.78,17.01 82.63,16.75 83.57,16.56 84.55,16.45 85.55,16.42 86.55,16.47 87.51,16.61 88.4,16.82 89.2,17.11 89.87,17.45 90.41,17.85 90.79,18.28 91.01,18.75 91.05,19.22 91.05,21.54 90.91,22.02 90.6,22.47 90.14,22.9 89.52,23.28 88.78,23.61 87.93,23.87 86.99,24.06 86.01,24.17 85.01,24.2 84.01,24.15 83.05,24.01 82.16,23.8 81.36,23.52 80.69,23.17 80.15,22.77 79.77,22.34 79.55,21.88 79.51,21.4" fill="#728792" stroke="#425965" stroke-width=".68" stroke-linejoin="round"/>
+<circle transform="matrix(0.95 -0.241 0.49 0.444 85.28 19.15)" r="5.4" fill="#b8c6cd" stroke="#425965" stroke-width="0.63"/>
+</svg>
