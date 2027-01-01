@@ -31,6 +31,7 @@ redirect_from:
 <h2 id="-news">News</h2>
 <div class="news-scroll" role="region" aria-label="News updates" tabindex="0">
 <ul class="news-list">
+<li><time datetime="2026-11">2026.11</time><span>I joined Sharpa Robotics as a research intern. Follow along as we make robots more dexterous! 🤖</span></li>
 <li><time datetime="2026-09">2026.09</time><span>I started my PhD at <a href="https://www.fudan.edu.cn/">Fudan University</a> in <span class="news-location">Shanghai <svg class="city-icon" viewBox="0 0 28 24" aria-hidden="true"><path d="M2 22h24M8 22V9m0-6v2m0 8v3m0 4v2M6 22l1-7m2 0 1 7M18 22V7l5-3v18M18 9h5M18 12h5M18 15h5M18 18h5M13 22V12h3v10"/><circle cx="8" cy="7" r="2"/><circle cx="8" cy="17" r="3"/></svg></span>. Here's to a journey full of wonder and challenges!</span></li>
 <li><time datetime="2026-06">2026.06</time><span>Our work <a href="https://arxiv.org/abs/2606.17011">ROVE</a> is available on arXiv.</span></li>
 <li><time datetime="2026-05">2026.05</time><span><a href="https://xiaowei-i.github.io/lit-locomotion/">LIT</a> is accepted by CASE 2026!</span></li>
