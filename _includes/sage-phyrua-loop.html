@@ -1,6 +1,5 @@
-<!-- Figure 2 and step descriptions from https://sage-physicalai.github.io/sage-phyrua/#system. -->
-<figure class="sage-loop" data-sage-loop aria-label="From physical feedback to reusable skills">
-<svg class="growth-figure growth-desktop" viewBox="0 0 1040 526" role="img" aria-label="A skill controls motion using sensor feedback. The agent uses a run record to encode a decision in candidate code. The harness can evaluate the candidate, and the selected skill can respond to the same condition during later calls.">
+<!-- Figure 2 from https://sage-physicalai.github.io/sage-phyrua/#system. -->
+<svg class="growth-figure" aria-hidden="true" viewBox="0 0 1040 526">
      <defs><marker id="growth-main-motion" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9Z" fill="#3b6a8a"/></marker><marker id="growth-main-edit" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9Z" fill="#82648e"/></marker><marker id="growth-main-retained" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9Z" fill="#287964"/></marker></defs>
      <g transform="translate(4 5)"><g color="#244f70">
      <rect x=".8" y=".8" width="448.4" height="302" rx="9" fill="#f4f8fb" stroke="#c1d3df"/><circle cx="29" cy="29" r="13" fill="currentColor"/><text x="29" y="34" text-anchor="middle" class="growth-letter">a</text><text x="53" y="36" text-anchor="start" class="growth-heading">Experiment loop</text>
@@ -62,80 +61,3 @@
        <text x="0" y="58" text-anchor="start" class="growth-body">when the condition is met.</text>
      </g></g></g></g>
      </svg>
-<svg class="growth-figure growth-mobile" viewBox="0 0 458 1092" role="img" aria-label="A skill controls motion using sensor feedback. The agent uses a run record to encode a decision in candidate code. The harness can evaluate the candidate, and the selected skill can respond to the same condition during later calls.">
-     <defs><marker id="growth-mobile-motion" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9Z" fill="#3b6a8a"/></marker><marker id="growth-mobile-edit" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9Z" fill="#82648e"/></marker><marker id="growth-mobile-retained" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9Z" fill="#287964"/></marker></defs>
-     <g transform="translate(4 5)"><g color="#244f70">
-     <rect x=".8" y=".8" width="448.4" height="302" rx="9" fill="#f4f8fb" stroke="#c1d3df"/><circle cx="29" cy="29" r="13" fill="currentColor"/><text x="29" y="34" text-anchor="middle" class="growth-letter">a</text><text x="53" y="36" text-anchor="start" class="growth-heading">Experiment loop</text>
-     <path d="M21 52h407" stroke="#d0dce6"/>
-     <g data-system-node="request" data-active-steps="0"><text x="22" y="84" text-anchor="start" class="growth-name">Task adapter</text><text x="22" y="106" text-anchor="start" class="growth-body">Calls a robot skill</text></g>
-     <path d="M165 80H221" class="growth-wire" stroke="#3b6a8a" data-system-wire="invoke" data-active-steps="0" marker-end="url(#growth-mobile-motion)"/>
-     <text x="237" y="84" text-anchor="start" class="growth-name">Loaded skill</text>
-     <text x="237" y="106" text-anchor="start" class="growth-body">Flexiv control app</text>
-     <image href="{{ '/images/papers/sage-phyrua-bench.svg' | relative_url }}" x="11" y="119" width="269" height="139"/>
-     <path d="M293 119V156Q293 165 284 165H266" class="growth-wire" stroke="#3b6a8a" data-system-wire="command" data-active-steps="0 1 5" marker-end="url(#growth-mobile-motion)"/>
-     <text x="301" y="156" text-anchor="start" class="growth-small">Motion</text>
-     <path d="M261 216H397Q406 216 406 207V119" class="growth-wire" stroke="#3b6a8a" data-system-wire="feedback" data-active-steps="1 5" marker-end="url(#growth-mobile-motion)"/>
-     <text x="321" y="206" text-anchor="middle" class="growth-small">Feedback</text>
-     <path d="M21 264h407" stroke="#cfdae2"/>
-     <text x="22" y="287" text-anchor="start" class="growth-signal-tag">Measured</text><text x="114" y="287" text-anchor="start" class="growth-body">Pose · force · instrument readings</text>
-   </g></g><g transform="translate(4 373)"><g color="#685376">
-     <rect x=".8" y=".8" width="448.4" height="302" rx="9" fill="#f8f6fa" stroke="#d4cbdc"/><circle cx="29" cy="29" r="13" fill="currentColor"/><text x="29" y="34" text-anchor="middle" class="growth-letter">b</text><text x="53" y="36" text-anchor="start" class="growth-heading">Self-improvement loop</text>
-     <path d="M21 52h407" stroke="#ded7e4"/>
-     <g transform="translate(0 69)">
-     <g class="growth-method" data-system-node="code" data-active-steps="2 3">
-       <rect class="growth-icon-tile" x="22" y="0" width="49" height="45" rx="7"/>
-       <g transform="translate(30 6)"><g class="growth-line-icon"><path d="M8 10l-6 6 6 6m17-12 6 6-6 6M19 6l-5 20"/></g></g><text x="89" y="18" text-anchor="start" class="growth-name">Coding agent</text><text x="89" y="42" text-anchor="start" class="growth-body">Fixed model revises code from run records.</text>
-     </g></g>
-     <path d="M47 116v20" class="growth-wire" stroke="#82648e" data-system-wire="revise" data-active-steps="3" marker-end="url(#growth-mobile-edit)"/>
-     <g transform="translate(0 143)">
-     <g class="growth-method" data-system-node="compare" data-active-steps="4">
-       <rect class="growth-icon-tile" x="22" y="0" width="49" height="45" rx="7"/>
-       <g transform="translate(30 6)"><g class="growth-line-icon"><path d="M2 5h12v20H2zm18 4h12v20H20M5 11h6m-6 5h5m13-1h6m-6 5h5"/></g></g><text x="89" y="18" text-anchor="start" class="growth-name">Candidate evaluation</text><text x="89" y="42" text-anchor="start" class="growth-body">Harness can compare versions offline.</text>
-     </g></g>
-     <path d="M47 190v21" class="growth-wire" stroke="#82648e" data-system-wire="evaluate" data-active-steps="4" marker-end="url(#growth-mobile-edit)"/>
-     <g transform="translate(0 218)">
-     <g class="growth-method" data-system-node="archive" data-active-steps="4 5">
-       <rect class="growth-icon-tile" x="22" y="0" width="49" height="45" rx="7"/>
-       <g transform="translate(30 6)"><g class="growth-line-icon"><path d="M2 11l15-6 15 6-15 6zM2 17l15 6 15-6M2 23l15 6 15-6"/></g></g><text x="89" y="18" text-anchor="start" class="growth-name">Retained skill</text><text x="89" y="42" text-anchor="start" class="growth-body">Source, entry point and preconditions.</text>
-     </g></g>
-   </g></g>
-     <path d="M130 310v59" class="growth-wire" stroke="#3b6a8a" data-system-wire="evidence" data-active-steps="1 2" marker-end="url(#growth-mobile-motion)"/><text x="119" y="342" text-anchor="end" class="growth-small">Run record</text>
-     <path d="M305 371v-59" class="growth-wire" stroke="#287964" data-system-wire="deploy" data-active-steps="0 5" marker-end="url(#growth-mobile-retained)"/><text x="316" y="336" text-anchor="start" class="growth-small">Deploy and</text><text x="316" y="355" text-anchor="start" class="growth-small">check version</text>
-     <g transform="translate(4 693)"><g color="#326d5c"><rect x=".8" y=".8" rx="9" width="448.4" height="394" fill="#f7faf8" stroke="#c5d8cd"/><circle cx="29" cy="29" r="13" fill="currentColor"/><text x="29" y="34" text-anchor="middle" class="growth-letter">c</text><text x="53" y="36" text-anchor="start" class="growth-heading">How a decision becomes part of a skill</text>
-     <path d="M21 52H428" stroke="#d3e2d9"/>
-     <path d="M48 134v54" class="growth-wire" stroke="#287964" data-system-wire="encode" data-active-steps="3" marker-end="url(#growth-mobile-retained)"/><path d="M48 244v54" class="growth-wire" stroke="#287964" data-system-wire="reuse" data-active-steps="5" marker-end="url(#growth-mobile-retained)"/>
-     <g transform="translate(48 107)"><g class="growth-stage" data-system-node="agent-decision" data-active-steps="0 1 2">
-       <text x="50" y="-35" text-anchor="start" class="growth-stage-time">First encounter</text>
-       <g transform="translate(0 0)"><g class="growth-stage-icon"><path d="M-23-16h46a3 3 0 0 1 3 3v24a3 3 0 0 1-3 3H-9l-10 7v-7h-4a3 3 0 0 1-3-3v-24a3 3 0 0 1 3-3z"/><path class="growth-decision" d="M0-9 9 0 0 9-9 0Z"/></g></g>
-       <text x="50" y="4" text-anchor="start" class="growth-case-title">The agent decides</text>
-       <text x="50" y="30" text-anchor="start" class="growth-body">Inspect the run record and</text>
-       <text x="50" y="50" text-anchor="start" class="growth-body">choose a response.</text>
-     </g></g><g transform="translate(48 217)"><g class="growth-stage" data-system-node="encoded-decision" data-active-steps="3 4">
-       <text x="50" y="-35" text-anchor="start" class="growth-stage-time">Between trials</text>
-       <g transform="translate(0 0)"><g class="growth-stage-icon"><path d="m-16-13-12 13 12 13m32-26 12 13-12 13"/><path class="growth-decision" d="M0-9 9 0 0 9-9 0Z"/></g></g>
-       <text x="50" y="4" text-anchor="start" class="growth-case-title">The agent writes a rule</text>
-       <text x="50" y="30" text-anchor="start" class="growth-body">Link a measurable condition</text>
-       <text x="50" y="50" text-anchor="start" class="growth-body">to an action in candidate code.</text>
-     </g></g><g transform="translate(48 327)"><g class="growth-stage" data-system-node="skill-decision" data-active-steps="5">
-       <text x="50" y="-35" text-anchor="start" class="growth-stage-time">Later skill call</text>
-       <g transform="translate(0 0)"><g class="growth-stage-icon"><path d="M-29 0h18m22 0h5l7-11h7m-14 11 7 11h7"/><circle cx="31" cy="-11" r="2.6"/><circle cx="31" cy="11" r="2.6"/><path class="growth-decision" d="M0-9 9 0 0 9-9 0Z"/></g></g>
-       <text x="50" y="4" text-anchor="start" class="growth-case-title">The skill applies it</text>
-       <text x="50" y="30" text-anchor="start" class="growth-body">Read fresh feedback and act</text>
-       <text x="50" y="50" text-anchor="start" class="growth-body">when the condition is met.</text>
-     </g></g></g></g>
-     </svg>
-<figcaption class="sage-loop-caption">
-<div data-sage-step><strong>Call the current skill</strong><p>The task adapter calls a skill on the robot. The skill reads sensor feedback as it controls motion.</p></div>
-<div data-sage-step hidden><strong>Encounter an unfamiliar condition</strong><p>The skill reaches a condition it cannot handle. The run record preserves the sensor readings and the action in progress.</p></div>
-<div data-sage-step hidden><strong>Decide how to respond</strong><p>The agent inspects the record, identifies the cue that matters, and chooses how to respond.</p></div>
-<div data-sage-step hidden><strong>Write the decision into the skill</strong><p>The agent revises the skill so that a measurable condition triggers the chosen response.</p></div>
-<div data-sage-step hidden><strong>Select a version for the next trial</strong><p>The harness can compare a candidate with the baseline offline under matched conditions. Before execution, it checks which version is loaded.</p></div>
-<div data-sage-step hidden><strong>Respond during a later call</strong><p>When the condition recurs, the loaded skill reads fresh feedback and executes the response encoded in the rule.</p></div>
-</figcaption>
-<div class="sage-loop-controls" data-sage-controls hidden>
-<button type="button" data-sage-play>Play animation</button>
-<button type="button" data-sage-prev aria-label="Previous step">←</button>
-<button type="button" data-sage-next aria-label="Next step">→</button>
-<span data-sage-status></span>
-</div>
-</figure>

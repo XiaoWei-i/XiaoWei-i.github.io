@@ -49,17 +49,21 @@ redirect_from:
 <p class="pub-category">Embodied AI &amp; RL</p>
 
 <div class="pub-entry sage-publication" id="sage-phyrua">
+<div class="pubteaser sage-teaser">
+<a class="sage-loop" data-sage-loop href="https://sage-physicalai.github.io/sage-phyrua/#system" aria-label="View the full SAGE-PhyRUA self-improvement animation">
+{% include sage-phyrua-loop.html %}
+</a>
+<div class="sage-demos" role="group" aria-label="SAGE-PhyRUA task demos">
+<a href="https://sage-physicalai.github.io/sage-phyrua/#pick-place"><img src="images/papers/sage-phyrua-pick-and-place.gif" alt="Device pick-and-place demo" width="240" height="180" loading="lazy" /></a>
+<a href="https://sage-physicalai.github.io/sage-phyrua/#assembly"><img src="images/papers/sage-phyrua-screw-assembly.gif" alt="Screw assembly demo" width="240" height="180" loading="lazy" /></a>
+<a href="https://sage-physicalai.github.io/sage-phyrua/#tuning"><img src="images/papers/sage-phyrua-fiber-coupling.gif" alt="Single-mode fiber coupling demo" width="240" height="180" loading="lazy" /></a>
+</div>
+</div>
 <div class="pub-body">
 <h3 class="pub-title">SAGE-PhyRUA: Physical Self-Improvement for Precision Manipulation and Force Control</h3>
 <p class="pub-authors"><strong>Wei Xiao</strong>*, Qi Zhang*, Jianan Li*, Yunfan Zhang, Maokai Qing, Xiang Zhang, Xuan Hou, Zehui Kong, Yiqing Wang, Jisong Cai, <a href="https://lzrobots.github.io/">Li Zhang</a>, <a href="https://yaomarkmu.github.io/">Yao Mu</a>, Yong Li, Hansen Zhong†, Fuxian Huang†, Weinan Zhang†</p>
 <p class="pub-venue"><em>Preprint</em></p>
 <div class="pub-links"><a href="https://arxiv.org/abs/2612.43622">Paper</a> <a href="https://sage-physicalai.github.io/sage-phyrua/">Project</a> <a href="https://sage-physicalai.github.io/sage-phyrua/#4-experimental-results">Demos</a></div>
-</div>
-{% include sage-phyrua-loop.html %}
-<div class="sage-demos" aria-label="SAGE-PhyRUA task demos">
-<a href="https://sage-physicalai.github.io/sage-phyrua/#pick-place"><img src="images/papers/sage-phyrua-pick-and-place.gif" alt="" width="240" height="180" loading="lazy" /><span>Device pick-and-place</span></a>
-<a href="https://sage-physicalai.github.io/sage-phyrua/#assembly"><img src="images/papers/sage-phyrua-screw-assembly.gif" alt="" width="240" height="180" loading="lazy" /><span>Screw assembly</span></a>
-<a href="https://sage-physicalai.github.io/sage-phyrua/#tuning"><img src="images/papers/sage-phyrua-fiber-coupling.gif" alt="" width="240" height="180" loading="lazy" /><span>Single-mode fiber coupling</span></a>
 </div>
 </div>
 
